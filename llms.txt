@@ -4,6 +4,9 @@
 
 ## Key pages
 - [This week in Renton & Newcastle](https://www.rentonnewcastledispatch.com/this-week/): the dated items for the current week, updated every Thursday
+- [Renton road closures this week](https://www.rentonnewcastledispatch.com/road-closures/): planned road, lane, ramp and transit closures, each with its agency notice
+- [Things to do in Renton this weekend](https://www.rentonnewcastledispatch.com/this-weekend/): Friday to Sunday, dated and linked to each organizer
+- [What's being built in Renton](https://www.rentonnewcastledispatch.com/whats-being-built/): land-use applications, hearings and comment deadlines by street and file number
 - [Renton & Newcastle news](https://www.rentonnewcastledispatch.com/news/): every story, newest first
 - [Reader asked](https://www.rentonnewcastledispatch.com/asked/): readers' questions answered from the public record
 - [Standards](https://www.rentonnewcastledispatch.com/standards/): publisher, sources, sponsors, corrections
